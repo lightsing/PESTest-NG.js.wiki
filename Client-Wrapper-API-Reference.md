@@ -71,4 +71,7 @@ This API will return an instance of class `Paper`. Look at the src to get more i
 ### finishExam(info)
 
 `info` is the element of `getUnfinishedExamInfo()` result array.
-This function will try to complete all questions and submit it. But trust me, the experiment question cannot get the right answer for now, however you can still get a full score. <del>Because this fucking damn system didn't do the integrity check. So, if you realize something, pls do not speak out.</del> 
+
+This function will try to complete all questions and submit it. 
+
+But trust me, the experiment question cannot get the right answer for now, however you can still get a full score. <del>Because this fucking damn system didn't do the integrity check. So, if you realize something, pls do not speak out.</del> 
