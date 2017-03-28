@@ -32,7 +32,7 @@ Possible exceptions:
 
 <del>As long as `logout` is not important (doesn't have any meaning) in this system,</del> this API won't give any response even error occurs.
 
-p.s: I'm sorry that I found this API is real for `logout` purpose. The official system use the API `isOnline`, if the user is online, the system won't allow user to login. However, you can still use all of the APIs. <del>(Is the brain of the official developer is full of shits?)</del>
+p.s: I'm sorry that I found this API is real for `logout` purpose. The official system use the API `isOnline`, if the user is online, the system won't allow user to login. However, you can still use all of the APIs. <del>(Is the brain of the official developer full of shits?)</del>
 
 So, I highly recommend you keep the option `loginUse` of `isOnline` `false`. And call `logout` method immediately after you call `login`.
 
@@ -60,3 +60,14 @@ Exmaple:
     IsCompleted: false,
     IsOpenExam: false } ]
 ```
+
+### getPaper(paperID)
+
+You need the `paperID` first, which is available in `getUnfinishedExamInfo()` or the raw API `getExamInfo(examID, userID)`.
+
+
+This API will return an instance of class `Paper`. Look at the src to get more info about this class before I write doc for classes.
+
+### finishExam(info)
+
+`info` is the element of `getUnfinishedExamInfo()` result array.
