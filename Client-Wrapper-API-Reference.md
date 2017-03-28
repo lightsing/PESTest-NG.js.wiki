@@ -30,7 +30,11 @@ Possible exceptions:
 
 ### logout()
 
-As long as `logout` is not important (doesn't have any meaning) in this system, this API won't give any response even error occurs.
+<del>As long as `logout` is not important (doesn't have any meaning) in this system,</del> this API won't give any response even error occurs.
+
+p.s: I'm sorry that I found this API is real for `logout` purpose. The official system use the API `isOnline`, if the user is online, the system won't allow user to login. However, you can still use all of the APIs. <del>(Is the brain of the official developer is full of shits?)</del>
+
+So, I highly recommend you keep the option `loginUse` of `isOnline` `false`. And call `logout` method immediately after you call `login`.
 
 You can just call it if you want, without expecting anything will happen.
 
