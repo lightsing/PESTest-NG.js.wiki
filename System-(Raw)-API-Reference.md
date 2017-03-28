@@ -65,10 +65,10 @@ Example:
   "StudentID":"1234567",
   "StudentName":"Name",
   "ClassID":12345,
-  "ClassName":"2016年春季-基础物理实验-2 半导体温度计设计与制作(2016-03-01 11:07:00)",
+  "ClassName":"2017年春季-基础物理实验-2 半导体温度计设计与制作(2016-03-01 11:07:00)",
   "PaperID":1058,
   "PaperName":"半导体温度计设计",
-  "PaperContentXml":`null`,
+  "PaperContentXml":'null',
   "GainPoint":0,
   "GainShowPoint":0,
   "IsSubmit":false
