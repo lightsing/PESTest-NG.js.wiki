@@ -55,7 +55,7 @@ Example:
 
 This will return an array of JSON.
 
-`PaperContentXml` will be null if this exam hasn't been submitted. Otherwise it will be an escaped xml string.
+`PaperContentXml` will be `null` if this exam hasn't been submitted. Otherwise it will be an escaped xml string.
 
 Example:
 ```JSON
@@ -68,7 +68,7 @@ Example:
   "ClassName":"2016年春季-基础物理实验-2 半导体温度计设计与制作(2016-03-01 11:07:00)",
   "PaperID":1058,
   "PaperName":"半导体温度计设计",
-  "PaperContentXml":<xml>,
+  "PaperContentXml":`null`,
   "GainPoint":0,
   "GainShowPoint":0,
   "IsSubmit":false
