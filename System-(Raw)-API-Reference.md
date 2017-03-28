@@ -114,3 +114,11 @@ Example:
   "IsSubmit":false
 }
 ```
+
+### Lab Dowload
+
+Actually this isn't an API.
+
+Lab content can be download at `http://url/FileUpload/LabConfig/<name>.zip` and `http://url/FileUpload/labConfig/<name>.lab`.
+
+The second file is just a xml.
